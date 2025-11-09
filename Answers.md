@@ -373,13 +373,3 @@ for shape in shapes:
 
 ---
 
-## Summary of OOP Concepts
-
-1. **Encapsulation**: Bundling data and methods, hiding implementation
-2. **Inheritance**: Creating new classes from existing ones
-3. **Polymorphism**: Same interface, different implementations
-4. **Abstraction**: Hiding complexity, showing only essential features
-
----
-
-**Note:** Late submissions will be marked out of 50%.
